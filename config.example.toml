@@ -1,0 +1,14 @@
+# Copy to config.toml and adjust. Contains NO secrets.
+# API keys (if any) go in environment variables, e.g. export LLM_API_KEY=...  (never commit them)
+
+[ingest]
+max_file_bytes = 1000000      # skip larger files (reported in ingestion health)
+max_files = 20000             # refuse very large repositories
+extra_exclude = ["tests/fixtures/*", "docs/*"]   # added to the built-in secret/venv excludes
+
+[storage]
+data_dir = ".codemap"         # per-project indexes; deleted on `codemap remove`
+
+[embedding]
+model = "sentence-transformers/all-MiniLM-L6-v2"
+batch_size = 64
