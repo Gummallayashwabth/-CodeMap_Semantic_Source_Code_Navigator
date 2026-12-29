@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codemap"
+version = "0.1.0.dev0"
+description = "Semantic source-code navigator for Python repositories"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+embed = ["sentence-transformers>=3", "numpy>=1.26"]
+data = ["datasets>=2.19", "pandas>=2"]
+
+[project.scripts]
+codemap = "codemap.cli:main"
+codemap-eval = "codemap.evaluate:main"
+
+[tool.setuptools]
+packages = ["codemap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

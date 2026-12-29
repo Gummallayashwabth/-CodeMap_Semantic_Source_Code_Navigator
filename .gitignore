@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+# local indexes and data: never commit datasets or user code
+.codemap/
+data/
+*.parquet
+*.jsonl.gz
+# secrets
+.env
+.env.*
+config.toml
+*.pem
