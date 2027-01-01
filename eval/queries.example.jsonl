@@ -1,0 +1,4 @@
+{"id": "s001", "repo": "sample_repo", "query": "which function creates the database connection", "relevant": ["shop/db.py::create_connection"], "type": "location"}
+{"id": "s002", "repo": "sample_repo", "query": "where is the input validation implemented", "relevant": ["shop/validation.py::validate_input"], "type": "location"}
+{"id": "s003", "repo": "sample_repo", "query": "store an order in the database", "relevant": ["shop/db.py::save_order", "shop/cart.py::Cart.checkout"], "type": "behaviour"}
+{"id": "s004", "repo": "sample_repo", "query": "add product to shopping cart", "relevant": ["shop/cart.py::Cart.add_item"], "type": "behaviour"}
